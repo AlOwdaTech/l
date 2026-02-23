@@ -1,0 +1,8 @@
+{
+  "name": "A.I.E.S - Artificial Intelligence Investigator Suite",
+  "description": "A comprehensive government-grade intelligence and investigation management system powered by Gemini AI for situational awareness, case management, and digital forensics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
